@@ -8,6 +8,7 @@ Run from the repository root unless another directory is specified.
 
 Copy [.env.example](../.env.example) to an ignored .env file without overwriting existing values. Supply MONGO_USERNAME, random hexadecimal MONGO_PASSWORD, and an independent JWT_KEY of at least 32 bytes.
 
+
 ```sh
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 docker compose up --build -d --wait
